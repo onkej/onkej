@@ -1,6 +1,6 @@
 ### Welcome 🐈‍⬛
 
-<!-- Hi, I'm a graduate student specializing in NLP/linguistics at Inalco, Paris. -->
+不改其樂。
 
 <!-- 
 ![My Stats](https://github-readme-stats.vercel.app/api?username=onkej&theme=nord&show_icons=true&hide_border=true&count_private=true)  
